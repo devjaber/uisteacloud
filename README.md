@@ -22,16 +22,16 @@
 
 **Uistea Cloud** is a web service for sharing files through encrypted transfers. Upload files from your dashboard, choose the access settings you need, and send the generated link by email or chat.
 
-Use it to send a document to a client, share a set of files with a teammate, or make a file available for a limited time.
+Use it to send a document to a client, share files with a teammate, or make a file available for a limited time.
 
 ## Features
 
 | Feature | What it lets you do |
 | :--- | :--- |
 | **Encrypted transfers** | Send files through Uistea Cloud’s encrypted transfer service. |
-| **Shareable links** | Copy a transfer link and send it through email, chat, or another app. |
+| **Shareable links** | Copy a transfer link and send it by email, chat, or another app. |
 | **Password protection** | Require recipients to enter a password before they can access the shared files. |
-| **Link expiration** | Set a time limit for access to a transfer. |
+| **Link expiration** | Choose how long a transfer link stays active. |
 | **Automatic deletion** | Configure files to be deleted automatically when you only need to share them temporarily. |
 
 ## Quick Start
@@ -45,10 +45,10 @@ Use it to send a document to a client, share a set of files with a teammate, or 
 
 <div align="center">
 
-**Official website** · [usitea.cloud](https://usitea.cloud/)
+<p><strong>Official website</strong> · <a href="https://usitea.cloud/">usitea.cloud</a></p>
 
 <a href="https://usitea.cloud/">
-  <img src="https://usitea.cloud/assets/images/UisteaCloud.gif" alt="Animated preview of Uistea Cloud" width="900">
+  <img src="https://usitea.cloud/assets/images/usiteacloud.png" alt="Uistea Cloud website preview" width="900">
 </a>
 
 </div>
