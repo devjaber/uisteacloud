@@ -6,7 +6,7 @@
   <img src="https://usitea.cloud/assets/images/logo/usitea-cloud-w.png" alt="Uistea Cloud logo" width="120">
 </picture>
 
-# Uistea Cloud
+# Uistea Cloud 
 
 ### Secure file sharing with links you control
 
